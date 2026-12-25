@@ -5,12 +5,6 @@ Discover stocks with strong EMA alignment.
 
 EMA.DNA is a technical stock market scanner that evaluates and ranks stocks based on their Exponential Moving Average (EMA) structure.
 
-<p align="center">
-<a href="https://jit-d.github.io/ema.dna/">
-<strong>↗ Launch EMA.DNA</strong>
-</a>
-</p>
-
 Overview
 
 EMA.DNA analyses stocks using four key Exponential Moving Averages to identify bullish price structures and measure their consistency through a Structure Score.
