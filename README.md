@@ -1,49 +1,81 @@
-EMA.DNA – EMA Structure Scanner
+EMA.DNA
+EMA Structure Scanner
 
-A stock market scanner that identifies and ranks stocks based on their Exponential Moving Average (EMA) structure.
+Discover stocks with strong EMA alignment.
 
-Live Tool: https://jit-d.github.io/ema.dna/
+EMA.DNA is a technical stock market scanner that evaluates and ranks stocks based on their Exponential Moving Average (EMA) structure.
 
-What It Does
+<p align="center">
+<a href="https://jit-d.github.io/ema.dna/">
+<strong>↗ Launch EMA.DNA</strong>
+</a>
+</p>
 
-EMA.DNA scans stocks and evaluates their EMA structure using four key moving averages:
+Overview
 
-EMA 20
-EMA 50
-EMA 100
-EMA 200
+EMA.DNA analyses stocks using four key Exponential Moving Averages to identify bullish price structures and measure their consistency through a Structure Score.
 
-It analyses the relationship between the current stock price and these EMAs to identify stocks with strong bullish structures.
+Core EMA Indicators
 
-Each stock receives a Structure Score (0–100) based on the consistency of its EMA alignment.
+EMA 20 → EMA 50 → EMA 100 → EMA 200
 
-What It Contains
-Stock Symbol: Identifies each stock.
-Current Price: Latest available closing price.
-Daily Change: Percentage change in stock price.
-High / Low: Latest trading session's high and low.
-EMA Values: EMA 20, 50, 100 and 200.
-Structure Score: Measures the consistency of the bullish EMA structure.
-Stock Ranking: Helps identify stocks with stronger EMA structures.
-Market Overview: Provides summary statistics of the scanned stocks.
+Features
+Feature	Description
+EMA Analysis	Tracks EMA 20, 50, 100 and 200
+Structure Score	Rates EMA structure from 0–100
+Stock Ranking	Ranks stocks by structure strength
+Price Analysis	Displays latest price and daily change
+High / Low	Shows recent trading range
+Market Overview	Summarises overall scan statistics
+Stock Search	Find individual stocks by symbol
+How It Works
+
+EMA.DNA evaluates the relationship between a stock's current price and its four EMAs.
+
+Ideal Bullish Structure
+
+text
+Current Price
+      ↓
+    EMA 20
+      ↓
+    EMA 50
+      ↓
+    EMA 100
+      ↓
+    EMA 200
+
+
+The scanner assigns a Structure Score based on the consistency of this alignment.
+
+Higher score: More consistent bullish EMA structure.
+Zero score: Required bullish alignment is not satisfied.
 How to Use
-Open EMA.DNA.
-Explore the available stock analysis.
-Search for a particular stock using its symbol.
-Select the available view or filtering option.
-Compare EMA values and structure scores to identify stocks with stronger technical alignment.
-Understanding the Structure Score
+Visit EMA.DNA.
+Browse the available stock analysis.
+Search for a stock using its symbol.
+Explore its EMA values and Structure Score.
+Compare stocks to find stronger EMA structures.
+Understanding the Score
+Score	Structure
+80–100	Strong
+60–79	Moderate
+40–59	Developing
+1–39	Weak
+0	Bullish alignment not satisfied
 
-The scanner evaluates the following bullish arrangement:
-
-Price > EMA 20 > EMA 50 > EMA 100 > EMA 200
-
-A higher score indicates a more consistent EMA structure.
-
-A score of zero means the required bullish alignment is not satisfied.
+Score ranges are descriptive interpretations, not probabilities of future returns.
 
 Disclaimer
 
-EMA.DNA is a technical analysis tool intended for research and educational purposes. Its scores are not guaranteed trading signals or investment recommendations.
+EMA.DNA is an analytical tool for technical market research. It does not provide financial advice or guaranteed trading signals. Always conduct independent research before making investment decisions.
 
-Always conduct your own research before making investment decisions.
+<p align="center">
+
+EMA.DNA
+
+Analyse the Structure. Understand the Trend.
+
+<a href="https://jit-d.github.io/ema.dna/">Open Scanner ↗</a>
+
+</p>
