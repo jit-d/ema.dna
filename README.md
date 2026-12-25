@@ -23,7 +23,7 @@ The scanner evaluates the alignment of the current stock price with EMA 20, EMA 
 | EMA Analysis | Tracks EMA 20, 50, 100 and 200 |
 | Structure Score | Rates EMA structure from 0–100 |
 | Stock Ranking | Ranks stocks based on structure strength |
-| Price Analysis | Displays the latest available stock price |
+| Price Analysis | Displays the end of the day stock price |
 | Daily Change | Shows daily percentage price movement |
 | High / Low | Displays recent trading range |
 | Market Overview | Provides summary statistics of scanned stocks |
